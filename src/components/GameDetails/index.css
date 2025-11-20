@@ -1,0 +1,10 @@
+.btn-gd {
+  background: none;
+  outline: none;
+  border-width: 0px;
+  cursor: pointer;
+  margin: 2vh;
+}
+.img-gd {
+  height: 25vh;
+}

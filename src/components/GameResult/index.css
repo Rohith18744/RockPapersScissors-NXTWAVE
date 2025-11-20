@@ -1,0 +1,50 @@
+.gr-cont1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 50vw;
+  height: 60vh;
+  font-family: Roboto;
+  margin-top: 30px;
+}
+.gr-cont2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.img-sizes {
+  height: 35vh;
+}
+.gr-cont3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.gr-cont4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.play-again-btn {
+  height: 40px;
+  width: 150px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #223a5f;
+  border-width: 0px;
+  outline: none;
+  cursor: pointer;
+  font-family: Bree Serif;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+.p-res {
+  font-size: 25px;
+}
